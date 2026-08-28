@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/style.css">
+  <title>Happy Birthday Cake</title>
+</head>
+<body>
+
+  <!-- Background stars -->
+  <div class="stars-bg"></div>
+
+  <!-- Main cake container -->
+  <div class="cake-main">
+    <div class="cake-scene" id="cakeScene">
+      <div class="cake-pivot" id="cakePivot">
+
+        <!-- Base tier -->
+        <div class="cake-tier tier-base" id="tierBase">
+          <div class="tier-top"></div>
+          <div class="tier-bottom"></div>
+          <div class="tier-side-walls" id="baseWalls"></div>
+        </div>
+
+        <!-- Top tier -->
+        <div class="cake-tier tier-top-part" id="tierTopPart">
+          <div class="tier-top"></div>
+          <div class="tier-bottom"></div>
+          <div class="tier-side-walls" id="topWalls"></div>
+        </div>
+
+        <!-- Candles -->
+        <div class="flame-pos" id="flamePos">
+          <div class="candle-wrap" style="--ca: 0deg">
+            <div class="candle"></div>
+            <div class="flame"></div>
+          </div>
+          <div class="candle-wrap" style="--ca: 120deg">
+            <div class="candle"></div>
+            <div class="flame"></div>
+          </div>
+          <div class="candle-wrap" style="--ca: 240deg">
+            <div class="candle"></div>
+            <div class="flame"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Candle hint -->
+  <div class="candle-hint" id="candleHint">Hãy nhấn vào ngọn nến</div>
+
+  <script src="./style/script.js"></script>
+</body>
+</html>
