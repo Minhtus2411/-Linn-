@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎂🎂🎂</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://i.postimg.cc/qvjz8QFW/Logo.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+
+  <body>
+    <div class="lock-screen" id="lock-screen">
+      <div class="lock-content">
+        <div class="lock-image">
+          <img src="style/img/Anh Pass.jpg" alt="Pass Image" />
+        </div>
+        <div class="lock-form">
+          <div class="lock-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="pass-dots" id="pass-dots">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+          <div class="numpad">
+            <button class="num-btn" data-value="1">1</button>
+            <button class="num-btn" data-value="2">2</button>
+            <button class="num-btn" data-value="3">3</button>
+            <button class="num-btn" data-value="4">4</button>
+            <button class="num-btn" data-value="5">5</button>
+            <button class="num-btn" data-value="6">6</button>
+            <button class="num-btn" data-value="7">7</button>
+            <button class="num-btn" data-value="8">8</button>
+            <button class="num-btn" data-value="9">9</button>
+            <button class="num-btn blank"></button>
+            <button class="num-btn" data-value="0">0</button>
+            <button class="num-btn delete-btn">
+              <i class="fa-solid fa-delete-left"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container main-content-hidden" id="main-content">
+      <div class="menu">
+        <button class="menu-item menu-music" id="btn-music">
+          <span class="icon"
+            ><img src="style/img/asset/music.png" alt="Music"
+          /></span>
+          <span>Music</span>
+        </button>
+        <button class="menu-item menu-letter" id="btn-letter">
+          <span class="icon"
+            ><img src="style/img/asset/letter.png" alt="Letter"
+          /></span>
+          <span>Letter</span>
+        </button>
+        <button class="menu-item menu-image" id="btn-image">
+          <span class="icon"
+            ><img src="style/img/asset/image.png" alt="Image"
+          /></span>
+          <span>Image</span>
+        </button>
+        <button class="menu-item menu-gift" id="btn-gift">
+          <span class="icon"
+            ><img src="style/img/asset/gift.png" alt="Gift"
+          /></span>
+          <span>Gift</span>
+        </button>
+      </div>
+    </div>
+
+    <button class="reset-lock-btn" id="btn-reset-lock">
+      <i class="fa-solid fa-lock"></i>
+    </button>
+
+    <div class="overlay" id="letter-overlay">
+      <div class="envelope-wrapper">
+        <div class="envelope" id="envelope-element">
+          <div class="envelope-flap"></div>
+          <div class="envelope-pocket"></div>
+          <div class="wax-seal" id="wax-seal-btn">
+            <i class="fa-solid fa-heart"></i>
+            <span class="seal-text">Mở Thư</span>
+          </div>
+          <div class="letter-modal">
+            <button class="close-btn" id="close-letter">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+            <img src="style/flower/Anh (1).png" class="deco-flower deco-tf" alt="" />
+            <img src="style/flower/Anh (2).png" class="deco-flower deco-br" alt="" />
+            <div class="letter-content">
+              <div class="letter-body" id="letter-body"></div>
+            </div>
+            <img
+              src="https://i.pinimg.com/originals/4e/89/d3/4e89d3e4ec4b1f59b1664e880a875c65.gif"
+              alt="Decoration"
+              class="letter-gif"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay" id="music-overlay">
+      <div class="music-modal">
+        <button class="close-btn" id="close-music">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="spotify-player">
+          <div class="player-header">
+            <img
+              src="style/img/asset/music.png"
+              alt="Spotify"
+              class="spotify-logo"
+            />
+            <span>Music Player</span>
+          </div>
+          <div class="player-body">
+            <div class="now-playing">
+              <div class="song-info">
+                <div class="album-art" id="album-art">
+                  <img src="" alt="Album Art" />
+                </div>
+                <div class="song-details">
+                  <h3 id="song-title">
+                    <span id="song-title-text">Select a song</span>
+                  </h3>
+                  <p id="song-artist">Artist name</p>
+                </div>
+              </div>
+
+              <div class="player-controls">
+                <div class="progress-container">
+                  <span id="current-time">0:00</span>
+                  <div class="progress-bar" id="progress-bar">
+                    <div class="progress" id="progress"></div>
+                  </div>
+                  <span id="duration">0:00</span>
+                </div>
+
+                <div class="control-buttons">
+                  <button class="ctrl-btn" id="prev-btn">
+                    <i class="fa-solid fa-backward-step"></i>
+                  </button>
+                  <button class="ctrl-btn play-pause" id="play-pause-btn">
+                    <i class="fa-solid fa-play"></i>
+                  </button>
+                  <button class="ctrl-btn" id="next-btn">
+                    <i class="fa-solid fa-forward-step"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="player-divider"></div>
+            <button class="song-list-toggle" id="song-list-toggle">
+              <i class="fa-solid fa-list"></i>
+              <span>Playlist</span>
+            </button>
+            <div class="song-list" id="song-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay" id="image-overlay">
+      <div class="image-modal">
+        <button class="close-btn" id="close-image">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="gallery-container">
+          <div class="photo-grid" id="photo-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay" id="lightbox-overlay" style="z-index: 2000">
+      <div class="lightbox-content">
+        <div class="lightbox-bg-flowers" id="lightbox-bg-flowers"></div>
+        <button class="close-btn" id="close-lightbox">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="lightbox-img-wrap">
+          <button class="lightbox-nav prev" id="lightbox-prev">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <img src="" alt="Full View" id="lightbox-img" />
+          <button class="lightbox-nav next" id="lightbox-next">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+        <button class="lightbox-heart" id="lightbox-heart">❤️</button>
+      </div>
+    </div>
+
+    <div class="overlay" id="gift-overlay">
+      <div class="gift-modal" id="gift-modal-element">
+        <button class="close-btn" id="close-gift">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <button class="fullscreen-btn" id="fullscreen-gift">
+          <i class="fa-solid fa-expand"></i>
+        </button>
+        <iframe
+          src="style/gift/cake.html"
+          frameborder="0"
+          class="gift-iframe"
+        ></iframe>
+      </div>
+    </div>
+
+    <div class="overlay" id="hint-overlay">
+      <div class="hint-modal">
+        <button class="close-btn" id="close-hint">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="hint-header">
+          <i class="fa-solid fa-gift"></i>
+          <h3>Gợi ý mật khẩu</h3>
+        </div>
+        <div class="scratch-card">
+          <div class="scratch-reveal">
+            <span class="pin-display">0209</span>
+          </div>
+          <canvas id="scratch-canvas" class="scratch-canvas"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <audio id="audio-player"></audio>
+
+    <script src="style/script.js"></script>
+  </body>
+</html>
